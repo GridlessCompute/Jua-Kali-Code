@@ -1,0 +1,12 @@
+[submodule "Arduino"]
+	path = Arduino
+	url = git@github.com:GridlessCompute/Jua-Kali-Arduino.git
+[submodule "Serial"]
+	path = Serial
+	url = git@github.com:GridlessCompute/Jua-Kali-Serial.git
+[submodule "Core"]
+	path = Core
+	url = git@github.com:GridlessCompute/Jua-Kali-Core.git
+[submodule "WebGUI"]
+	path = WebGUI
+	url = git@github.com:GridlessCompute/Jua-Kali-WebGUI.git
